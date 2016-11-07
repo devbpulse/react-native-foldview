@@ -3,15 +3,15 @@
   "version": "0.0.1",
   "private": true,
   "scripts": {
-    "start": "./node_modules/.bin/react-native start",
+    "start": "node init && ./node_modules/.bin/react-native start",
     "ios": "./node_modules/.bin/react-native run-ios",
     "android": "./node_modules/.bin/react-native run-android",
     "test": "jest"
   },
   "dependencies": {
-    "exponent": "^10.0.4",
+    "exponent": "^11.0.0",
     "react": "15.3.1",
-    "react-native": "github:exponentjs/react-native#sdk-10.0.0",
+    "react-native": "github:exponentjs/react-native#sdk-11.0.0",
     "react-native-foldview": "file:../../"
   },
   "jest": {
