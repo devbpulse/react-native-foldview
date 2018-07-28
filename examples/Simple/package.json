@@ -3,7 +3,7 @@
   "version": "0.0.1",
   "private": true,
   "scripts": {
-    "start": "./node_modules/.bin/react-native start",
+    "start": "node init && ./node_modules/.bin/react-native start",
     "ios": "./node_modules/.bin/react-native run-ios",
     "android": "./node_modules/.bin/react-native run-android",
     "test": "jest"
